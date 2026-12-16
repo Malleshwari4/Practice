@@ -6,14 +6,14 @@ public class OrgTest {
 
 	@Test
 	public void CreateOrg() {
-		String url =System.getProperty("url");
-		System.out.println(url);
+//		String url =System.getProperty("url");
+//		System.out.println(url);
 		System.out.println("Exceuted CreateOrg");
 	}
 	@Test
 	public void ModifyOrg() {
-		String un= System.getProperty("username");
-		System.out.println(un);
+//		String un= System.getProperty("username");
+//		System.out.println(un);
 		System.out.println("Exceuted ModifyOrg");
 	}
 
