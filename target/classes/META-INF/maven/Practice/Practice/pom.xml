@@ -6,6 +6,12 @@
 	<artifactId>
 		Practice</artifactId>
 	<version>0.0.1-SNAPSHOT</version>
+	<properties>
+		<maven.compiler.source>21</maven.compiler.source>
+		<maven.compiler.target>21</maven.compiler.target>
+
+		<suiteXmlFile>testng.xml</suiteXmlFile>
+	</properties>
 	<dependencies>
 		<!-- Source:
 		https://mvnrepository.com/artifact/org.seleniumhq.selenium/selenium-java -->
@@ -14,6 +20,27 @@
 			<artifactId>selenium-java</artifactId>
 			<version>4.52.0</version>
 			<scope>compile</scope>
+		</dependency>
+		<!-- Source:
+		https://mvnrepository.com/artifact/com.jayway.jsonpath/json-path -->
+		<dependency>
+			<groupId>com.jayway.jsonpath</groupId>
+			<artifactId>json-path</artifactId>
+			<version>3.0.0</version>
+		</dependency>
+		<!-- Source:
+		https://mvnrepository.com/artifact/com.googlecode.json-simple/json-simple -->
+		<dependency>
+			<groupId>com.googlecode.json-simple</groupId>
+			<artifactId>json-simple</artifactId>
+			<version>1.1.1</version>
+		</dependency>
+		<!-- Source:
+		https://mvnrepository.com/artifact/io.rest-assured/rest-assured -->
+		<dependency>
+			<groupId>io.rest-assured</groupId>
+			<artifactId>rest-assured</artifactId>
+			<version>7.0.1</version>
 		</dependency>
 		<!-- Source:
 		https://mvnrepository.com/artifact/com.googlecode.json-simple/json-simple -->
@@ -38,6 +65,13 @@
 			<version>7.10.2</version>
 
 		</dependency>
+		<!-- Source:
+		https://mvnrepository.com/artifact/tools.jackson.core/jackson-databind -->
+		<dependency>
+			<groupId>tools.jackson.core</groupId>
+			<artifactId>jackson-databind</artifactId>
+			<version>3.3.1</version>
+		</dependency>
 
 		<!-- Source:
 		https://mvnrepository.com/artifact/com.mysql/mysql-connector-j -->
@@ -57,8 +91,9 @@
 		<plugins>
 			<plugin>
 				<groupId>org.apache.maven.plugins</groupId>
-				<artifactId> maven-surefire-plugin</artifactId>
+				<artifactId>maven-surefire-plugin</artifactId>
 				<version>3.5.4</version>
+
 				<configuration>
 					<suiteXmlFiles>
 						<suiteXmlFile>${suiteXmlFile}</suiteXmlFile>
@@ -68,18 +103,20 @@
 		</plugins>
 	</build>
 	<profiles>
+
 		<profile>
 			<id>Org</id>
 			<properties>
 				<suiteXmlFile>testng.xml</suiteXmlFile>
 			</properties>
 		</profile>
+
 		<profile>
 			<id>Contacts</id>
 			<properties>
 				<suiteXmlFile>testng12.xml</suiteXmlFile>
 			</properties>
 		</profile>
-	</profiles>
 
+	</profiles>
 </project>

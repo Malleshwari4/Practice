@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="1" passed="1" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-12-28T16:29:37 IST" name="Default suite" finished-at="2026-12-28T16:29:38 IST" duration-ms="882">
+    <groups>
+    </groups>
+    <test started-at="2026-12-28T16:29:37 IST" name="Default test" finished-at="2026-12-28T16:29:38 IST" duration-ms="882">
+      <class name="com.sample.crud.withBdd.getSingleProject">
+        <test-method signature="getProject()[pri:0, instance:com.sample.crud.withBdd.getSingleProject@313ac989]" started-at="2026-12-28T16:29:37 IST" name="getProject" finished-at="2026-12-28T16:29:38 IST" duration-ms="832" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- getProject -->
+      </class> <!-- com.sample.crud.withBdd.getSingleProject -->
+    </test> <!-- Default test -->
+  </suite> <!-- Default suite -->
+</testng-results>
